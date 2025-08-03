@@ -1,0 +1,27 @@
+#root {
+  margin: 16px;
+}
+
+h1 {
+
+
+
+}
+
+h2 {
+  font-size: 1 rem;
+}
+
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 
+}
+
+li {
+  list-style: none;
+  margin: 8px;
+  padding: 8px;
+  border: whitesmoke 3px solid;
+  border-radius: 8px;
+}
